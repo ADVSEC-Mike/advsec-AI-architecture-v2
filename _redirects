@@ -1,0 +1,13 @@
+# Netlify redirects - old pages to their new homes (301 = moved for good)
+/index.html              /                       301
+/about.html              /about/                 301
+/contact.html            /contact/               301
+/camera-fax              /our-site-audits/       301
+/camera-fax.html         /our-site-audits/       301
+/silo-cleaner            /pdf-library-cleanup/   301
+/silo-cleaner.html       /pdf-library-cleanup/   301
+/pdf-forensic-lab        /                       301
+/pdf-forensic-lab.html   /                       301
+/partners                /sitedeck/pilot/        301
+/partners.html           /sitedeck/pilot/        301
+/sitedeck.html           /sitedeck/              301

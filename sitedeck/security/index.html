@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SiteDeck security and privacy | ADVSEC</title>
+  <meta name="description" content="How SiteDeck keeps an owner's security records private: on-premises, encrypted with a key only the owner holds, air-gap option, integrator lanes, approvals, the two-person rule and a full change history.">
+  <link rel="canonical" href="https://adv-sec-conn.com/sitedeck/security/">
+  <meta property="og:title" content="SiteDeck security and privacy | ADVSEC">
+  <meta property="og:description" content="How SiteDeck keeps an owner's security records private: on-premises, encrypted with a key only the owner holds, air-gap option, integrator lanes, approvals, the two-person rule and a full change history.">
+  <meta property="og:url" content="https://adv-sec-conn.com/sitedeck/security/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/SourceSans3-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/site.css">
+  <script src="/static/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Advanced Security Connections - home"><img src="/static/img/advsec-logo.png" alt="Advanced Security Connections" width="133" height="52"></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <details><summary>SiteDeck</summary><div class="menu"><a href="/sitedeck/">Overview<small>Every device, one trusted record</small></a><a href="/sitedeck/security/" aria-current=page>Security and privacy<small>How your data stays yours</small></a><a href="/sitedeck/pilot/">Pilot program<small>Now accepting pilot partners</small></a></div></details>
+        <a href="/our-site-audits/">Our Site Audits</a>
+        <a href="/pdf-library-cleanup/">PDF Library Cleanup</a>
+        <a href="/about/">About</a>
+        <a class="cta" href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="navy hero">
+      <div class="wrap">
+        <div class="kicker">SiteDeck · Security and privacy</div>
+        <h1>Your records stay yours.<span class="accent">ADVSEC never holds your key.</span></h1>
+        <p class="lead">A list of every camera, panel, switch and license is a map of your security system. SiteDeck is built so that map stays on your network, in your hands, readable only by the people you choose.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <div class="grid g3"><div class="card"><h3>On your network, not in a cloud</h3><p>SiteDeck runs on a company server at your site. Staff and integrators open it in a browser on your network, over HTTPS. There is no SiteDeck cloud account and nothing to connect to the internet.</p></div><div class="card"><h3>Air-gap, if you want it</h3><p>Choose Air-gap at setup and SiteDeck never reaches the internet: no online maps (GPS coordinates are shown instead), no web links, no online backups. Change it later if your needs change.</p></div><div class="card"><h3>An encrypted database</h3><p>The whole database is encrypted with a 256-bit key (SQLCipher). A copy of the file on its own is unreadable.</p></div><div class="card"><h3>A key only you hold</h3><p>The key is made on your server during installation, locked to the Windows account that runs SiteDeck, and printed once on a Recovery Sheet for your two Master Admins. ADVSEC never holds your key - even we can't read your database.</p></div><div class="card"><h3>Encrypted, tested backups</h3><p>Backups are encrypted with the same key and can go to a local drive, your NAS or USB. A Test button opens any backup and checks it, without restoring anything.</p></div><div class="card"><h3>Each integrator in its own lane</h3><p>Integrators see only the sites and locations they're assigned. Choose the Only view and they see just the devices their company covers - other companies' equipment stays hidden.</p></div><div class="card"><h3>New people are approved first</h3><p>Anyone added by someone who isn't a Master Admin waits until a Master Admin approves them. Declined people are kept on record, never deleted.</p></div><div class="card"><h3>The two-person rule</h3><p>Enforce it and SiteDeck keeps at least two Master Admins at all times. A new Master Admin is approved by a second one, and nobody can remove the last two.</p></div><div class="card"><h3>A full change history</h3><p>Every add, edit, install, replacement, removal, approval and download is recorded - who, when, the old value and the new. Records are set inactive, never deleted.</p></div><div class="card"><h3>Keys and codes stay hidden</h3><p>License keys and activation codes are masked. Revealing one is limited to Master Admins and recorded. They never appear in reports, exports or support copies.</p></div><div class="card"><h3>Sign-in for everything</h3><p>Photos and library documents open only after sign-in. Repeated failed sign-ins lock that computer out for a while, and every attempt is in the access log.</p></div><div class="card"><h3>Support without your secrets</h3><p>When you need help, SiteDeck makes a review copy with every license key, activation code and password removed. You decide what leaves the building.</p></div></div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap split">
+        <div><div class="kicker">Set up your way</div><h2>Three choices at installation</h2>
+          <p>Every owner is different, so SiteDeck asks before it starts. A Master Admin can change any of these later, and every change is recorded.</p></div>
+        <ol class="nums">
+          <li><span><b>Air-gap or internet</b>Fully private, or allowed to reach outside services.</span></li>
+          <li><span><b>What integrators see</b>Everything at their assigned places, or only their own devices.</span></li>
+          <li><span><b>The two-person rule</b>A warning, or enforced.</span></li>
+        </ol>
+      </div>
+    </section>
+    <section class="center">
+      <div class="wrap"><h2>Questions from your security team?</h2><p class="lead">We're happy to walk your IT and security staff through how SiteDeck is built.</p>
+        <div class="btns" style="justify-content:center"><a class="btn" href="/contact/?topic=demo">Ask for a walkthrough</a><a class="btn ghost" href="/sitedeck/">Back to SiteDeck</a></div></div>
+    </section>
+
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">Advanced Security Connections</div>
+          <p class="mt0">ADVSEC · Physical security records that owners control. Georgia, USA.</p>
+          <p><a href="/sitedeck/"><span class="wordmark" style="font-size:20px"><span class="s">Site</span><span class="d">Deck</span></span></a> - our record of every security device you own.</p>
+        </div>
+        <div><h4>SiteDeck</h4><ul>
+          <li><a href="/sitedeck/">Overview</a></li><li><a href="/sitedeck/security/">Security and privacy</a></li>
+          <li><a href="/sitedeck/pilot/">Pilot program</a></li><li><a href="/resources/SiteDeck_Brochure.pdf">Brochure (PDF)</a></li></ul></div>
+        <div><h4>Services</h4><ul>
+          <li><a href="/our-site-audits/">Our Site Audits</a></li><li><a href="/pdf-library-cleanup/">PDF Library Cleanup</a></li></ul></div>
+        <div><h4>ADVSEC</h4><ul>
+          <li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+          <li><a href="/resources/ADVSEC_PrivacyPolicy_sealed.pdf">Privacy policy (PDF)</a></li>
+          <li><a href="/resources/ADVSEC_TermsConditions_sealed.pdf">Terms and conditions (PDF)</a></li></ul></div>
+      </div>
+      <div class="foot-base"><span>&copy; 2013&ndash;<span id="year">2026</span> Advanced Security Connections, LLC (ADVSEC). All rights reserved.</span>
+        <span>No tracking cookies. No analytics.</span></div>
+    </div>
+  </footer>
+</body>
+</html>

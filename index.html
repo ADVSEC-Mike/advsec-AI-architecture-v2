@@ -1,184 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ADVSEC - PDF & Document Security for the AI Era</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
-<style>
-    /* Mobile fallback: deep-zoom pan/pinch is the wrong interaction for a
-       phone, even bug-free -- below this breakpoint, show a static image
-       + stacked story instead of the interactive viewer entirely. */
-    .mobile-story-fallback { display: none; }
-    @media (max-width: 768px) {
-        .viewport-command-deck { display: none; }
-        .mobile-story-fallback {
-            display: block; padding: 20px 15px; max-width: 600px; margin: 0 auto;
-        }
-        .mobile-story-fallback img { width: 100%; height: auto; border-radius: 6px; display: block; }
-        .mobile-story-block { margin: 15px 0 40px 0; }
-        .mobile-story-block h3 { color: var(--advsec-blue); font-size: 20px; margin-bottom: 10px; }
-        .mobile-story-block p { font-size: 16px; line-height: 1.6; color: var(--text-dark); }
-        .mobile-story-block a { display: inline-block; margin-top: 10px; color: var(--advsec-blue); font-weight: 700; text-decoration: none; }
-    }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Security Connections (ADVSEC) | Physical security records that owners control</title>
+  <meta name="description" content="ADVSEC builds one trusted record of every security device an owner has - what it is, where it is, what it plugs into and who to call - and keeps it in the owner's hands.">
+  <link rel="canonical" href="https://adv-sec-conn.com/">
+  <meta property="og:title" content="Advanced Security Connections (ADVSEC) | Physical security records that owners control">
+  <meta property="og:description" content="ADVSEC builds one trusted record of every security device an owner has - what it is, where it is, what it plugs into and who to call - and keeps it in the owner's hands.">
+  <meta property="og:url" content="https://adv-sec-conn.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/SourceSans3-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/site.css">
+  <script src="/static/js/site.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Advanced Security Connections - home"><img src="/static/img/advsec-logo.png" alt="Advanced Security Connections" width="133" height="52"></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <details><summary>SiteDeck</summary><div class="menu"><a href="/sitedeck/">Overview<small>Every device, one trusted record</small></a><a href="/sitedeck/security/">Security and privacy<small>How your data stays yours</small></a><a href="/sitedeck/pilot/">Pilot program<small>Now accepting pilot partners</small></a></div></details>
+        <a href="/our-site-audits/">Our Site Audits</a>
+        <a href="/pdf-library-cleanup/">PDF Library Cleanup</a>
+        <a href="/about/">About</a>
+        <a class="cta" href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
 
-<header class="static-header">
-<div class="header-container">
-<div class="logo-area">
-<img src="/assets/logo-advsec.jpg" alt="ADVSEC LLC Logo" class="header-logo">
-</div>
-<nav class="main-navigation">
-<a href="index.html" class="nav-item active">Home</a>
-<div class="dropdown">
-<button class="dropbtn">ADVSEC Solutions ▾</button>
-<div class="dropdown-content">
-<a href="silo-cleaner.html">PDF Silo Cleaner</a>
-<a href="camera-fax.html">Camera FAX</a>
-</div>
-</div>
-<div class="dropdown">
-<button class="dropbtn">ADVSEC Apps ▾</button>
-<div class="dropdown-content">
-<a href="pdf-forensic-lab.html">PDF Metadata Forensic Portal</a>
-</div>
-</div>
-<a href="about.html" class="nav-item">About</a>
-<a href="partners.html" class="nav-item">Partners</a>
-<a href="contact.html" class="nav-item">Contact</a>
-</nav>
-</div>
-</header>
+    <section class="navy hero">
+      <div class="wrap">
+        <div class="kicker">Advanced Security Connections</div>
+        <h1>Physical security records<span class="accent">that owners control.</span></h1>
+        <p class="lead">35 years in physical security, and the same problem at almost every owner: nobody has one trusted record of what's installed - what it is, where it is, what it plugs into, and who to call when it needs service. We build that record, and we keep it in your hands.</p>
+        <div class="btns"><a class="btn" href="/sitedeck/">See SiteDeck</a><a class="btn ghost" href="/sitedeck/pilot/">Ask about the pilot program</a></div>
+      </div>
+    </section>
 
-<main class="viewport-command-deck">
-<div class="text-mission-center">
-<h1 class="main-headline">If an AI Can't Verify Your Document, It Won't Trust It.</h1>
-<p class="sub-headline">We seal your PDFs with real, verifiable ownership -- so AI tools recognize your content as yours, instead of guessing.</p>
-</div>
+    <section class="plan" aria-label="What we do">
+      <div class="wrap">
+        <div class="grid g3">
+          <a class="card" href="/sitedeck/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg><h3>SiteDeck</h3>
+            <p>Every security device you own, in one trusted record - on your own network, encrypted, with every integrator kept to the devices they cover.</p><span class="more">See SiteDeck &rarr;</span></a>
+          <a class="card" href="/our-site-audits/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="M9 13l2 2 4-4"/></svg><h3>Our Site Audits</h3>
+            <p>We walk your sites, verify every device and its settings, and train your team and integrators to keep the record right from then on.</p><span class="more">How an audit works &rarr;</span></a>
+          <a class="card" href="/pdf-library-cleanup/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><h3>PDF Library Cleanup</h3>
+            <p>Datasheets and manuals cleaned of factory clutter, renamed, and filled in so people - and search tools - find the right document the first time.</p><span class="more">Clean up a library &rarr;</span></a>
+        </div>
+      </div>
+    </section>
 
-<!-- COMMAND CONSOLE DASHBOARD (desktop only -- hidden below 768px) -->
-<div class="blueprint-container-block">
-<div class="blueprint-outer-frame">
-<div id="openseadragon-viewer"></div>
-</div>
-<div id="tactical-overlay" class="overlay-hidden side-panel">
-<div class="overlay-header" style="font-family: monospace; border-bottom: 2px solid var(--advsec-blue); padding-bottom: 10px; margin-bottom: 20px;">SCROLL GUIDE</div>
-<div id="overlay-message" style="font-size: 16px; line-height: 1.6;">Scroll to explore the story behind this facility...</div>
-</div>
-</div>
-</main>
+    <section>
+      <div class="wrap split">
+        <div>
+          <div class="kicker">Why owners call us</div>
+          <h2>The record is usually scattered.</h2>
+          <p>Spreadsheets from the last install. A different list from each integrator. Manuals in someone's inbox. A camera nobody can find on the network. When the board asks for a plan - or a camera goes dark at 2 AM - the answers take days.</p>
+          <ul class="ticks">
+            <li>Several integrators, each with their own version of the truth</li>
+            <li>Upgrades planned without knowing what's already there</li>
+            <li>Support calls that start with "what model is it?"</li>
+          </ul>
+          <p><a href="/sitedeck/">See how SiteDeck answers it in seconds &rarr;</a></p>
+        </div>
+        <figure style="margin:0"><img class="shot" src="/static/img/site_cats.jpg" alt="SiteDeck Site View for a sample site, counting its devices by category" width="1400" height="372" loading="lazy"></figure>
+      </div>
+    </section>
 
-<!-- MOBILE FALLBACK: same three beats as the desktop deep-zoom story,
-     delivered as a normal scroll instead of pinch-zoom. TODO: swap the
-     three placeholder image paths below for your own high-res screenshots
-     matching each waypoint, once you've captured them. -->
-<div class="mobile-story-fallback">
-<img src="/assets/mobile-overview.PNG" alt="ADVSEC secure compound, full overview">
-<div class="mobile-story-block">
-<h3>A Complete Security Operation.</h3>
-<p>Physical security and digital security used to be two separate jobs. We built ADVSEC on the idea that they're actually one job -- protecting what's yours, whether it's a building or a document.</p>
-</div>
+    <section class="band">
+      <div class="wrap split flip">
+        <div>
+          <div class="kicker">Since 1991</div>
+          <h2>Built by someone who has lived in the field.</h2>
+          <p>Mike Schweinsberg has spent 35 years with the manufacturers, integrators and owners of IP video, recording, access control and intercom systems. SiteDeck is the tool he wanted at every one of those sites.</p>
+          <div class="btns"><a class="btn ghost" href="/about/">About ADVSEC</a><a class="btn" href="/contact/">Contact Mike</a></div>
+        </div>
+        <div class="card"><h3>Private by design</h3>
+          <ul class="ticks" style="margin:0">
+            <li>Runs on your own server, on your network</li>
+            <li>Encrypted database - ADVSEC never holds your key</li>
+            <li>Works with no internet at all, if you choose</li>
+            <li>Every change recorded, nothing ever deleted</li>
+          </ul></div>
+      </div>
+    </section>
 
-<img src="/assets/mobile-heritage.PNG" alt="ADVSEC physical security infrastructure documentation">
-<div class="mobile-story-block">
-<h3>Where We Started: Physical Security.</h3>
-<p>Since 1991, we've documented and audited IP-based security video systems -- cameras, switches, recorders, all the infrastructure most companies lose track of over time. That same discipline for knowing exactly what you have, and proving it, is where everything else we do began.</p>
-<a href="camera-fax.html">See Camera FAX →</a>
-</div>
-
-<img src="/assets/mobile-focus.PNG" alt="ADVSEC underground security operations center, sealed and verified">
-<div class="mobile-story-block">
-<h3>The Same Discipline, Applied to Your Documents.</h3>
-<p>Your PDF library deserves the same level of proof your physical assets get. The PDF Silo Cleaner rebuilds ownership data into every file in your library, then seals each one with a real, verifiable digital signature -- so an AI reading your documents can trust them the same way it would trust a verified building.</p>
-<a href="silo-cleaner.html">See the PDF Silo Cleaner →</a>
-</div>
-</div>
-
-<div class="ibm-validation-quote" style="max-width: 900px; margin: 60px auto; padding: 30px; border-left: 5px solid var(--advsec-blue); background-color: #f8f9fa;">
-<p style="font-size: 20px; font-style: italic; line-height: 1.6; color: var(--text-dark); margin-bottom: 15px;">
-"To ensure data and AI resilience, <strong>93% of executives</strong> say they must factor AI sovereignty—an organization's ability to control and govern its AI systems, data, and infrastructure at all times—into their business strategy..."
-</p>
-<cite style="display: block; font-size: 14px; color: #666; font-style: normal; font-weight: 600;">
-— IBM Institute for Business Value, <a href="https://www.ibm.com/thought-leadership/institute-business-value/report/business-trends-2026?lnk=thinkhptrends4us" target="_blank" style="color: var(--advsec-blue); text-decoration: none; border-bottom: 1px dashed var(--advsec-blue);">"Global AI Resilience" Core Trends Report 🔗</a>
-</cite>
-</div>
-
-<!-- THE THREE THREATS, PLAIN LANGUAGE -->
-<section class="diagnostic-section" style="width: 90%; max-width: 1200px; margin: 80px auto;">
-<h2 class="section-heading" style="text-align: center; margin-bottom: 40px;">Three Ways Your PDFs Are Already Invisible to AI</h2>
-<div class="diagnostic-threat-grid">
-
-<div class="threat-card">
-<div class="threat-icon">🏛️</div>
-<h3 class="threat-title">No One Owns This File</h3>
-<p class="threat-desc">If a PDF is missing its copyright and source information, AI models can't tell who it belongs to. It gets treated like an orphan with no owner -- even if your name is printed right on the page.</p>
-</div>
-
-<div class="threat-card">
-<div class="threat-icon">⚖️</div>
-<h3 class="threat-title">One Verified Master Copy</h3>
-<p class="threat-desc">When copies of the same document are scattered across the internet, AI has to guess which one is real. We make one copy the clearly verified original, so every AI system points back to the same trusted source.</p>
-</div>
-
-<div class="threat-card">
-<div class="threat-icon">👁️</div>
-<h3 class="threat-title">Your Server Might Be Deleting the Proof</h3>
-<p class="threat-desc">Many websites are set up to open PDFs directly in the browser instead of downloading them -- and that setting quietly strips out the hidden ownership data inside. We make sure the file an AI actually reads is the complete, untouched original.</p>
-</div>
-
-</div>
-</section>
-
-<!-- NEW: CLOSING CTA -- POINTS DIRECTLY AT SILO CLEANER -->
-<section class="diagnostic-section" style="width: 90%; max-width: 1000px; margin: 80px auto; text-align: center;">
-<h2 class="section-heading" style="margin-bottom: 20px;">This Starts With One Tool: The PDF Silo Cleaner</h2>
-<p class="body-paragraph" style="font-size: 18px; max-width: 750px; margin: 0 auto 40px auto; color: var(--text-dark);">
-The PDF Silo Cleaner is our patent-pending tool that fixes all three problems above -- rebuilding a PDF's ownership data from scratch, across an entire library at once, so every file leaves fully identified and verifiable.
-</p>
-
-<!-- Custom SVG: before/after document, built to match site's brand colors -->
-<svg viewBox="0 0 480 160" style="width: 100%; max-width: 480px; height: auto; margin-bottom: 40px;" role="img" aria-label="A blank, unverified PDF becomes a sealed, verified PDF after processing">
-  <g>
-    <rect x="10" y="20" width="90" height="120" rx="6" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="2"/>
-    <line x1="28" y1="50" x2="82" y2="50" stroke="#D1D5DB" stroke-width="4"/>
-    <line x1="28" y1="65" x2="82" y2="65" stroke="#D1D5DB" stroke-width="4"/>
-    <line x1="28" y1="80" x2="65" y2="80" stroke="#D1D5DB" stroke-width="4"/>
-    <text x="55" y="150" text-anchor="middle" font-size="12" fill="#9CA3AF" font-family="sans-serif">Unverified</text>
-  </g>
-  <g>
-    <path d="M190 80 L240 80 M230 70 L240 80 L230 90" stroke="var(--advsec-blue)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g>
-    <rect x="280" y="20" width="90" height="120" rx="6" fill="#FFFFFF" stroke="var(--advsec-blue)" stroke-width="2.5"/>
-    <line x1="298" y1="50" x2="352" y2="50" stroke="var(--text-dark)" stroke-width="4"/>
-    <line x1="298" y1="65" x2="352" y2="65" stroke="var(--text-dark)" stroke-width="4"/>
-    <line x1="298" y1="80" x2="335" y2="80" stroke="var(--text-dark)" stroke-width="4"/>
-    <circle cx="345" cy="105" r="16" fill="var(--advsec-blue)"/>
-    <path d="M337 105 L343 111 L354 98" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="325" y="150" text-anchor="middle" font-size="12" fill="var(--advsec-blue)" font-family="sans-serif" font-weight="600">Sealed & Verified</text>
-  </g>
-</svg>
-
-<a href="silo-cleaner.html" class="bronze-download-btn">See How It Works ↗</a>
-</section>
-
-<div class="legal-links-container" style="text-align: center; margin: 40px auto 20px auto; padding: 10px 0;">
-<p style="font-size: 14px; font-family: monospace;">
-<a href="/resources/ADVSEC_PrivacyPolicy_sealed.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--advsec-blue); text-decoration: none; margin-right: 20px;">Privacy Policy & Data Sovereignty Directive (PDF) 🔗</a>
-<span style="color: #666;">|</span>
-<a href="/resources/ADVSEC_TermsConditions_sealed.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--advsec-blue); text-decoration: none; margin-left: 20px;">Terms & Conditions (PDF) 🔗</a>
-</p>
-</div>
-
-<footer class="static-footer">
-<p>&copy; 2013 - 2026 Advanced Security Connections, LLC (ADVSEC). All Rights Reserved. Sovereign Infrastructure Protected.</p>
-</footer>
-
-<script src="script.js"></script>
-
-
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">Advanced Security Connections</div>
+          <p class="mt0">ADVSEC · Physical security records that owners control. Georgia, USA.</p>
+          <p><a href="/sitedeck/"><span class="wordmark" style="font-size:20px"><span class="s">Site</span><span class="d">Deck</span></span></a> - our record of every security device you own.</p>
+        </div>
+        <div><h4>SiteDeck</h4><ul>
+          <li><a href="/sitedeck/">Overview</a></li><li><a href="/sitedeck/security/">Security and privacy</a></li>
+          <li><a href="/sitedeck/pilot/">Pilot program</a></li><li><a href="/resources/SiteDeck_Brochure.pdf">Brochure (PDF)</a></li></ul></div>
+        <div><h4>Services</h4><ul>
+          <li><a href="/our-site-audits/">Our Site Audits</a></li><li><a href="/pdf-library-cleanup/">PDF Library Cleanup</a></li></ul></div>
+        <div><h4>ADVSEC</h4><ul>
+          <li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+          <li><a href="/resources/ADVSEC_PrivacyPolicy_sealed.pdf">Privacy policy (PDF)</a></li>
+          <li><a href="/resources/ADVSEC_TermsConditions_sealed.pdf">Terms and conditions (PDF)</a></li></ul></div>
+      </div>
+      <div class="foot-base"><span>&copy; 2013&ndash;<span id="year">2026</span> Advanced Security Connections, LLC (ADVSEC). All rights reserved.</span>
+        <span>No tracking cookies. No analytics.</span></div>
+    </div>
+  </footer>
 </body>
 </html>

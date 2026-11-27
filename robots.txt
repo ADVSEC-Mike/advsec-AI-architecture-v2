@@ -1,8 +1,4 @@
-# robots.txt for Advanced Security Connections, LLC.
-# ADVSEC Sovereign Standard - 2026 Hardening Cycle
-
 User-agent: *
-# The License directive must be an absolute URL
-License: https://adv-sec-conn.com/license.rsl
+Allow: /
 
 Sitemap: https://adv-sec-conn.com/sitemap.xml

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact ADVSEC</title>
+  <meta name="description" content="Contact Advanced Security Connections about SiteDeck, the pilot program, site audits or PDF library cleanup.">
+  <link rel="canonical" href="https://adv-sec-conn.com/contact/">
+  <meta property="og:title" content="Contact ADVSEC">
+  <meta property="og:description" content="Contact Advanced Security Connections about SiteDeck, the pilot program, site audits or PDF library cleanup.">
+  <meta property="og:url" content="https://adv-sec-conn.com/contact/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/SourceSans3-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/site.css">
+  <script src="/static/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Advanced Security Connections - home"><img src="/static/img/advsec-logo.png" alt="Advanced Security Connections" width="133" height="52"></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <details><summary>SiteDeck</summary><div class="menu"><a href="/sitedeck/">Overview<small>Every device, one trusted record</small></a><a href="/sitedeck/security/">Security and privacy<small>How your data stays yours</small></a><a href="/sitedeck/pilot/">Pilot program<small>Now accepting pilot partners</small></a></div></details>
+        <a href="/our-site-audits/">Our Site Audits</a>
+        <a href="/pdf-library-cleanup/">PDF Library Cleanup</a>
+        <a href="/about/">About</a>
+        <a class="cta" href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="navy hero">
+      <div class="wrap">
+        <div class="kicker">Contact</div>
+        <h1>Get in touch.</h1>
+        <p class="lead">Tell us a little about your sites and what you need. We typically reply within one business day.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap split" style="align-items:start">
+        <form name="contact" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <div class="row">
+            <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="row">
+            <div><label for="org">Organization</label><input id="org" name="organization" autocomplete="organization" required></div>
+            <div><label for="position">Position</label><input id="position" name="position" autocomplete="organization-title"></div>
+          </div>
+          <label for="topic">What's this about?</label>
+          <select id="topic" name="topic" required>
+            <option value="pilot">SiteDeck pilot program</option>
+            <option value="demo">A SiteDeck demo or walkthrough</option>
+            <option value="integrator">I'm an integrator</option>
+            <option value="audit">A site audit</option>
+            <option value="pdf">PDF library cleanup</option>
+            <option value="other">Something else</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="How many sites, who services them, and what you'd like to fix."></textarea>
+          <button class="btn" type="submit">Send message</button>
+          <p class="fine mt2">Your message comes straight to ADVSEC and is used only to reply to you. See the <a href="/resources/ADVSEC_PrivacyPolicy_sealed.pdf">privacy policy</a>.</p>
+        </form>
+        <div class="card">
+          <h3>Mike Schweinsberg</h3>
+          <p>Principal, Advanced Security Connections LLC<br>Georgia, USA</p>
+          <!-- PASTE FROM THE OLD contact.html: the Proton email link and the Signal QR image -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">Advanced Security Connections</div>
+          <p class="mt0">ADVSEC · Physical security records that owners control. Georgia, USA.</p>
+          <p><a href="/sitedeck/"><span class="wordmark" style="font-size:20px"><span class="s">Site</span><span class="d">Deck</span></span></a> - our record of every security device you own.</p>
+        </div>
+        <div><h4>SiteDeck</h4><ul>
+          <li><a href="/sitedeck/">Overview</a></li><li><a href="/sitedeck/security/">Security and privacy</a></li>
+          <li><a href="/sitedeck/pilot/">Pilot program</a></li><li><a href="/resources/SiteDeck_Brochure.pdf">Brochure (PDF)</a></li></ul></div>
+        <div><h4>Services</h4><ul>
+          <li><a href="/our-site-audits/">Our Site Audits</a></li><li><a href="/pdf-library-cleanup/">PDF Library Cleanup</a></li></ul></div>
+        <div><h4>ADVSEC</h4><ul>
+          <li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+          <li><a href="/resources/ADVSEC_PrivacyPolicy_sealed.pdf">Privacy policy (PDF)</a></li>
+          <li><a href="/resources/ADVSEC_TermsConditions_sealed.pdf">Terms and conditions (PDF)</a></li></ul></div>
+      </div>
+      <div class="foot-base"><span>&copy; 2013&ndash;<span id="year">2026</span> Advanced Security Connections, LLC (ADVSEC). All rights reserved.</span>
+        <span>No tracking cookies. No analytics.</span></div>
+    </div>
+  </footer>
+</body>
+</html>
