@@ -1,3 +1,5 @@
+License: https://adv-sec-conn.com/license.xml
+
 User-agent: *
 Allow: /
 
