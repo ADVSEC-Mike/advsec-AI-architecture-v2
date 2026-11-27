@@ -164,3 +164,11 @@ button.btn { cursor: pointer; font: inherit; font-weight: 700; }
 .site-head .wrap { height: 80px; }
 @media (max-width: 900px) { .nav { top: 80px; } }
 .foot-brand { color: #fff; font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+/* blueprint grid carried through the site (the full site plan stays on the home page) */
+.navy { background-color: var(--navy);
+  background-image: linear-gradient(rgba(255, 255, 255, .055) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255, 255, 255, .055) 1px, transparent 1px);
+  background-size: 40px 40px; }
+.band { background-color: var(--bg-2);
+  background-image: linear-gradient(#E3E9F0 1px, transparent 1px), linear-gradient(90deg, #E3E9F0 1px, transparent 1px);
+  background-size: 40px 40px; }
